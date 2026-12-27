@@ -1,16 +1,77 @@
+```html
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Ali Smart Hub</title>
-<style>
-body { background-color: blue; color: white; text-align: center; font-family: Arial; padding-top: 100px; }
-h1 { font-size: 50px; }
-button { padding: 15px 30px; font-size: 20px; border: none; border-radius: 10px; background: white; color: blue; }
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ali Smart Hub</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<h1>Ali Smart Hub 💙</h1>
-<p>Welcome to my website</p>
-<button>Click Me</button>
+<script src="app.js"></script>
+<header>
+    <h1>🚀 ALI SMART HUB</h1>
+    <p>Smart Learning | Smart Results</p>
+    <h4>Created By: Ali Yaseen</h4>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#chatbot">Chatbot</a>
+    <a href="#marksheet">Marksheet</a>
+    <a href="#social">Social Media</a>
+</nav>
+
+<section id="home">
+    <h2>Welcome to My Website</h2>
+    <p>Your digital learning platform.</p>
+</section>
+
+<section id="chatbot">
+    <h2>🤖 Smart Chatbot</h2>
+    <div id="chatBox">
+        <p>Bot: Hello! Welcome to Ali Smart Hub.</p>
+    </div>
+    <input type="text" id="userInput"
+    placeholder="Type your message...">
+    <button onclick="sendMessage()">Send Message</button>
+</section>
+
+<section id="marksheet">
+    <h2>📚 Student Marksheet Calculator</h2>
+
+    <input type="text" id="student" placeholder="Student Name">
+    <input type="text" id="roll" placeholder="Roll Number">
+
+    <input type="number" id="english" placeholder="English Marks">
+    <input type="number" id="math" placeholder="Math Marks">
+    <input type="number" id="computer" placeholder="Computer Marks">
+    <input type="number" id="science" placeholder="Science Marks">
+    <input type="number" id="urdu" placeholder="Urdu Marks">
+
+    <button onclick="calculateMarks()">Calculate Result</button>
+
+    <div id="result"></div>
+</section>
+
+<section id="social">
+    <h2>🌐 Share My Website</h2>
+
+    <a href="https://wa.me/?text=Check%20my%20website"
+    target="_blank">WhatsApp</a>
+
+    <a href="https://www.facebook.com/sharer/sharer.php?u=https://example.com"
+    target="_blank">Facebook</a>
+
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://example.com"
+    target="_blank">LinkedIn</a>
+</section>
+
+<footer>
+    <p>© 2026 ALI SMART HUB | Created by Ali Yaseen</p>
+</footer>
+
+<script src="app.js"></script>
 </body>
 </html>
+```
